@@ -185,7 +185,6 @@ public func disableBluetooth(): Unit {
  * Obtains the Bluetooth status of a device.
  *
  * @returns { BluetoothState } Returns the Bluetooth status.
- * @throws { BusinessException } 201 - Permission denied. [since 10 - 12]
  * @throws { BusinessException } 801 - Capability not supported.
  * @throws { BusinessException } 2900001 - Service stopped.
  * @throws { BusinessException } 2900099 - Operation failed.
@@ -193,7 +192,6 @@ public func disableBluetooth(): Unit {
 @!APILevel[
     since: "26.1.0",
     syscap: "SystemCapability.Communication.Bluetooth.Core",
-    permission: "ohos.permission.ACCESS_BLUETOOTH",
     throwexception: true
 ]
 public func getState(): BluetoothState {

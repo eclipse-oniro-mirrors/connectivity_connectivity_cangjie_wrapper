@@ -170,7 +170,6 @@ public func getRemoteDeviceName(deviceId: String): String {
  *
  * @param { String } deviceId - Indicates device ID. For example, "11:22:33:AA:BB:FF".
  * @returns { DeviceClass } The class of the remote device.
- * @throws { BusinessException } 201 - Permission denied.
  * @throws { BusinessException } 801 - Capability not supported.
  * @throws { BusinessException } 2900001 - Service stopped.
  * @throws { BusinessException } 2900003 - Bluetooth disabled.
