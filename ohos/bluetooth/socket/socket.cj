@@ -223,12 +223,11 @@ func connectWithOptions(cDeviceId: CString, uuid: String, secure: Bool, sppType:
  * Obtain the device id in the client socket.
  *
  * @param { Int32 } clientSocket - Indicates client socket.
- * @returns { String } Returns the connected device id.
+ * @returns { String } Returns the connected device id
  */
 @!APILevel[
     since: "26.1.0",
-    syscap: "SystemCapability.Communication.Bluetooth.Core",
-    throwexception: true
+    syscap: "SystemCapability.Communication.Bluetooth.Core"
 ]
 public func getDeviceId(clientSocket: Int32): String {
     var errorCode: Int32 = 0
@@ -309,12 +308,8 @@ public func sppWrite(clientSocket: Int32, data: ArrayBuffer): Unit {
 /**
  * Asynchronous interface for reading data from the socket.
  *
- * Only one read can be pending for a client socket; a second call while a read is pending
- * fails with **401**. A read that fails on the native side fails with **2901054**.
- *
  * @param { Int32 } clientSocket - Indicates the client socket ID, returned by **sppAccept** or **sppConnect**.
  * @param { AsyncCallback<ArrayBuffer> } callback - Callback used to return the spp read data.
- * @throws { BusinessException } 401 - Parameter error. Parameter verification failed.
  * @throws { BusinessException } 801 - Capability not supported.
  * @throws { BusinessException } 2901054 - IO error.
  * @throws { BusinessException } 2900099 - Operation failed.
