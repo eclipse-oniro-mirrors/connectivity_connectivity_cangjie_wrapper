@@ -600,6 +600,9 @@ public class WifiScanInfo {
     }
 }
 
+/**
+ * Wi-Fi EAP method.
+ */
 @Derive[ToString, Equatable]
 @!APILevel[
     since: "26.1.0",
@@ -691,6 +694,9 @@ public enum EapMethod {
 
 }
 
+/**
+ * Wi-Fi phase 2 method.
+ */
 @Derive[ToString, Equatable]
 @!APILevel[
     since: "26.1.0",
@@ -773,6 +779,9 @@ public enum Phase2Method {
 
 }
 
+/**
+ * Describes the WAPI pre-shared key Type.
+ */
 @Derive[ToString, Equatable]
 @!APILevel[
     since: "26.1.0",
@@ -801,6 +810,9 @@ public enum WapiPskType {
 
 }
 
+/**
+ * Wi-Fi band type.
+ */
 @Derive[ToString, Equatable]
 @!APILevel[
     since: "26.1.0",
@@ -856,6 +868,9 @@ public enum WifiBandType {
 
 }
 
+/**
+ * P2P connection status.
+ */
 @Derive[ToString, Equatable]
 @!APILevel[
     since: "26.1.0",
@@ -884,6 +899,9 @@ public enum P2pConnectState {
 
 }
 
+/**
+ * P2P device status.
+ */
 @Derive[ToString, Equatable]
 @!APILevel[
     since: "26.1.0",
